@@ -1,0 +1,43 @@
+{
+  "editor.autoIndent": "full",
+  "editor.formatOnType": true,
+  "editor.formatOnSave": true,
+  "editor.acceptSuggestionOnEnter": "on",
+  "editor.inlineSuggest.enabled": false,
+  "editor.suggest.preview": false,
+  "emmet.showExpandedAbbreviation": "always",
+  "editor.fontFamily": "Cascadia Code, Consolas, monospace",
+  "editor.fontSize": 15,
+  "editor.lineHeight": 24,
+  "editor.fontLigatures": true,
+  "editor.minimap.enabled": false,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.rulers": [100],
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "workbench.colorTheme": "Dark Modern",
+  "workbench.colorCustomizations": {
+    "editor.background": "#111827",
+    "editorGutter.background": "#111827",
+    "sideBar.background": "#0B1220",
+    "activityBar.background": "#0B1220",
+    "titleBar.activeBackground": "#0B1220",
+    "panel.background": "#0B1220",
+    "statusBar.background": "#0F766E",
+    "statusBar.foreground": "#F0FDFA",
+    "focusBorder": "#2DD4BF"
+  },
+  "editor.tokenColorCustomizations": {
+    "comments": "#7F9F8D",
+    "strings": "#F6C177",
+    "keywords": "#C4A7E7",
+    "functions": "#82AAFF",
+    "numbers": "#F78C6C",
+    "types": "#80CBC4"
+  },
+  "html.format.indentInnerHtml": true,
+  "html.format.wrapLineLength": 100,
+  "css.format.newlineBetweenRules": true,
+  "liveServer.settings.donotShowInfoMsg": true
+}

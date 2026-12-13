@@ -1,0 +1,2873 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elzero Dashboard</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h3>Elzero</h3>
+
+      <ul>
+        <li>
+          <a href="#dashboard" class="dashboard-link">
+            <i class="fa-solid fa-chart-bar"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#settings" class="settings-link">
+            <i class="fa-solid fa-gear"></i>
+            <span>Settings</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#profile" class="profile-link">
+            <i class="fa-regular fa-user"></i>
+            <span>Profile</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#projects" class="projects-link">
+            <i class="fa-solid fa-diagram-project"></i>
+            <span>Projects</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#courses" class="courses-link">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>Courses</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#friends" class="friends-link">
+            <i class="fa-regular fa-circle-user"></i>
+            <span>Friends</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#files" class="files-link">
+            <i class="fa-regular fa-file"></i>
+            <span>Files</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#plans" class="plans-link">
+            <i class="fa-regular fa-credit-card"></i>
+            <span>Plans</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+
+      <!-- Header -->
+      <div class="head">
+        <div class="search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="search" placeholder="Type A Keyword">
+        </div>
+
+        <div class="icons">
+          <span class="notification">
+            <i class="fa-regular fa-bell"></i>
+          </span>
+
+          <img src="Images/avatar.png" alt="Profile">
+        </div>
+      </div>
+
+      <!-- Dashboard Page -->
+      <div id="dashboard">
+        <h1>Dashboard</h1>
+
+        <div class="wrapper">
+
+          <!-- Welcome -->
+          <div class="welcome">
+            <div class="intro">
+              <div class="text">
+                <h2>Welcome</h2>
+                <p>Elzero</p>
+              </div>
+
+              <img src="Images/welcome.png" alt="Welcome">
+            </div>
+
+            <img class="avatar" src="Images/avatar.png" alt="Avatar">
+
+            <div class="body">
+              <div>
+                Osama Elzero
+                <span>Developer</span>
+              </div>
+
+              <div>
+                80
+                <span>Projects</span>
+              </div>
+
+              <div>
+                $8500
+                <span>Earned</span>
+              </div>
+            </div>
+
+            <a href="#profile" class="visit">Profile</a>
+          </div>
+
+          <!-- Quick Draft -->
+          <div class="quick-draft">
+            <h2>Quick Draft</h2>
+            <p>Write A Draft For Your Ideas</p>
+
+            <input type="text" class="draft-title" placeholder="Title">
+            <textarea class="draft-content" placeholder="Your Thought"></textarea>
+
+            <button type="button" class="save">Save</button>
+          </div>
+
+          <!-- Yearly Targets -->
+          <div class="yearly-targets">
+            <h2>Yearly Targets</h2>
+            <p>Targets Of The Year</p>
+
+            <div class="target-row">
+              <div class="icon">
+                <i class="fa-solid fa-dollar-sign"></i>
+              </div>
+
+              <div class="details">
+                <span>Money</span>
+                <h3>$20.000</h3>
+
+                <div class="progress">
+                  <div class="fill">
+                    <span>80%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="target-row">
+              <div class="icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
+
+              <div class="details">
+                <span>Projects</span>
+                <h3>24</h3>
+
+                <div class="progress">
+                  <div class="fill">
+                    <span>55%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="target-row">
+              <div class="icon">
+                <i class="fa-solid fa-users"></i>
+              </div>
+
+              <div class="details">
+                <span>Team</span>
+                <h3>12</h3>
+
+                <div class="progress">
+                  <div class="fill">
+                    <span>75%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tickets Statistics -->
+          <div class="tickets-statistics">
+            <h2>Tickets Statistics</h2>
+            <p>Everything About Support Tickets</p>
+
+            <div class="tickets-boxes">
+              <div class="ticket-box">
+                <i class="fa-regular fa-rectangle-list"></i>
+                <h3>2500</h3>
+                <span>Total</span>
+              </div>
+
+              <div class="ticket-box">
+                <i class="fa-solid fa-spinner"></i>
+                <h3>500</h3>
+                <span>Pending</span>
+              </div>
+
+              <div class="ticket-box">
+                <i class="fa-regular fa-circle-check"></i>
+                <h3>1900</h3>
+                <span>Closed</span>
+              </div>
+
+              <div class="ticket-box">
+                <i class="fa-regular fa-rectangle-xmark"></i>
+                <h3>100</h3>
+                <span>Deleted</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Latest News -->
+          <div class="latest-news">
+            <h2>Latest News</h2>
+
+            <div class="news-row">
+              <img src="Images/news-01.png" alt="News">
+
+              <div class="info">
+                <h3>Created SASS Section</h3>
+                <p>New SASS Examples &amp; Tutorials</p>
+              </div>
+
+              <span>3 Days Ago</span>
+            </div>
+
+            <div class="news-row">
+              <img src="Images/news-02.png" alt="News">
+
+              <div class="info">
+                <h3>Changed The Design</h3>
+                <p>A Brand New Website Design</p>
+              </div>
+
+              <span>5 Days Ago</span>
+            </div>
+
+            <div class="news-row">
+              <img src="Images/news-03.png" alt="News">
+
+              <div class="info">
+                <h3>Team Increased</h3>
+                <p>3 Developers Joined The Team</p>
+              </div>
+
+              <span>7 Days Ago</span>
+            </div>
+
+            <div class="news-row">
+              <img src="Images/news-04.png" alt="News">
+
+              <div class="info">
+                <h3>Added Payment Gateway</h3>
+                <p>Many New Payment Gateways Added</p>
+              </div>
+
+              <span>9 Days Ago</span>
+            </div>
+          </div>
+
+          <!-- Latest Tasks -->
+          <div class="latest-tasks">
+            <h2>Latest Tasks</h2>
+
+            <div class="task-row">
+              <div class="info">
+                <h3>Record One New Video</h3>
+                <p>Record Python Create Exe Project</p>
+              </div>
+
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+
+            <div class="task-row">
+              <div class="info">
+                <h3>Write Article</h3>
+                <p>Write Low Level vs High Level Languages</p>
+              </div>
+
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+
+            <div class="task-row">
+              <div class="info">
+                <h3>Finish Project</h3>
+                <p>Publish Academy Programming Project</p>
+              </div>
+
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+
+            <div class="task-row done">
+              <div class="info">
+                <h3>Attend The Meeting</h3>
+                <p>Attend The Project Business Analysis Meeting</p>
+              </div>
+
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+
+            <div class="task-row">
+              <div class="info">
+                <h3>Finish Lesson</h3>
+                <p>Finish Teaching Flex Box</p>
+              </div>
+
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+          </div>
+
+          <!-- Top Search Items -->
+          <div class="top-search">
+            <h2>Top Search Items</h2>
+
+            <div class="search-row search-heading">
+              <span>Keyword</span>
+              <span>Search Count</span>
+            </div>
+
+            <div class="search-row">
+              <span>Programming</span>
+              <span>220</span>
+            </div>
+
+            <div class="search-row">
+              <span>JavaScript</span>
+              <span>180</span>
+            </div>
+
+            <div class="search-row">
+              <span>PHP</span>
+              <span>160</span>
+            </div>
+
+            <div class="search-row">
+              <span>Code</span>
+              <span>145</span>
+            </div>
+
+            <div class="search-row">
+              <span>Design</span>
+              <span>110</span>
+            </div>
+
+            <div class="search-row">
+              <span>Logic</span>
+              <span>95</span>
+            </div>
+          </div>
+
+          <!-- Latest Uploads -->
+          <div class="latest-uploads">
+            <h2>Latest Uploads</h2>
+
+            <div class="upload-row">
+              <img src="Images/pdf.svg" alt="PDF">
+
+              <div class="info">
+                <span>my-file.pdf</span>
+                <p>Elzero</p>
+              </div>
+
+              <span class="file-size">2.9mb</span>
+            </div>
+
+            <div class="upload-row">
+              <img src="Images/avi.svg" alt="AVI">
+
+              <div class="info">
+                <span>My-Video-File.avi</span>
+                <p>Admin</p>
+              </div>
+
+              <span class="file-size">4.9mb</span>
+            </div>
+
+            <div class="upload-row">
+              <img src="Images/psd.svg" alt="PSD">
+
+              <div class="info">
+                <span>My-Psd-File.pdf</span>
+                <p>Osama</p>
+              </div>
+
+              <span class="file-size">4.5mb</span>
+            </div>
+
+            <div class="upload-row">
+              <img src="Images/zip.svg" alt="ZIP">
+
+              <div class="info">
+                <span>My-Zip-File.pdf</span>
+                <p>User</p>
+              </div>
+
+              <span class="file-size">8.9mb</span>
+            </div>
+
+            <div class="upload-row">
+              <img src="Images/dll.svg" alt="DLL">
+
+              <div class="info">
+                <span>My-DLL-File.pdf</span>
+                <p>Admin</p>
+              </div>
+
+              <span class="file-size">4.9mb</span>
+            </div>
+
+            <div class="upload-row">
+              <img src="Images/eps.svg" alt="EPS">
+
+              <div class="info">
+                <span>My-Eps-File.pdf</span>
+                <p>Designer</p>
+              </div>
+
+              <span class="file-size">8.9mb</span>
+            </div>
+          </div>
+
+          <!-- Last Project Progress -->
+          <div class="last-project">
+            <h2>Last Project Progress</h2>
+
+            <ul>
+              <li class="finished">Got The Project</li>
+              <li class="finished">Started The Project</li>
+              <li class="finished">The Project About To Finish</li>
+              <li class="current">Test The Project</li>
+              <li>Finish The Project &amp; Get Money</li>
+            </ul>
+
+            <img class="project-image" src="Images/project.png" alt="Project">
+          </div>
+
+          <!-- Reminders -->
+          <div class="reminders">
+            <h2>Reminders</h2>
+
+            <div class="reminder-row blue">
+              <h3>Check My Tasks List</h3>
+              <p>28/09/2022 - 12:00am</p>
+            </div>
+
+            <div class="reminder-row green">
+              <h3>Check My Projects</h3>
+              <p>26/10/2022 - 12:00am</p>
+            </div>
+
+            <div class="reminder-row orange">
+              <h3>Call All My Clients</h3>
+              <p>05/11/2022 - 12:00am</p>
+            </div>
+
+            <div class="reminder-row red">
+              <h3>Finish The Development Workshop</h3>
+              <p>20/12/2022 - 12:00am</p>
+            </div>
+          </div>
+
+          <!-- Latest Post -->
+          <div class="latest-post">
+            <h2>Latest Post</h2>
+
+            <div class="post-author">
+              <img src="Images/avatar.png" alt="Profile">
+
+              <div class="info">
+                <h3>Osama Elzero</h3>
+                <span>About 3 Hours Ago</span>
+              </div>
+            </div>
+
+            <p class="post-content">
+              You can fool all of the people some of the time,
+              and some of the people all of the time,
+              but you can't fool all of the people all of the time.
+            </p>
+
+            <div class="post-stats">
+              <span>
+                <i class="fa-regular fa-heart"></i>
+                1.8K
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                500
+              </span>
+            </div>
+          </div>
+
+          <!-- Social Media Stats -->
+          <div class="social-media">
+            <h2>Social Media Stats</h2>
+
+            <div class="social-row twitter">
+              <i class="fa-brands fa-twitter"></i>
+              <span>90K Followers</span>
+              <a href="#dashboard">Follow</a>
+            </div>
+
+            <div class="social-row facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+              <span>2M Like</span>
+              <a href="#dashboard">Like</a>
+            </div>
+
+            <div class="social-row youtube">
+              <i class="fa-brands fa-youtube"></i>
+              <span>1M Subs</span>
+              <a href="#dashboard">Subscribe</a>
+            </div>
+
+            <div class="social-row linkedin">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span>70K Followers</span>
+              <a href="#dashboard">Follow</a>
+            </div>
+          </div>
+
+          <!-- Dashboard Projects Table -->
+          <div class="projects">
+            <h2>Projects</h2>
+
+            <div class="responsive-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Finish Date</th>
+                    <th>Client</th>
+                    <th>Price</th>
+                    <th>Team</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>Ministry Wikipedia</td>
+                    <td>10 May 2022</td>
+                    <td>Ministry</td>
+                    <td>$5300</td>
+                    <td>
+                      <div class="project-team">
+                        <img src="Images/team-01.png" alt="Member">
+                        <img src="Images/team-02.png" alt="Member">
+                        <img src="Images/team-03.png" alt="Member">
+                        <img src="Images/team-04.png" alt="Member">
+                      </div>
+                    </td>
+                    <td>
+                      <span class="status pending">Pending</span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Elzero Shop</td>
+                    <td>12 Oct 2021</td>
+                    <td>Elzero Company</td>
+                    <td>$1500</td>
+                    <td>
+                      <div class="project-team">
+                        <img src="Images/team-01.png" alt="Member">
+                        <img src="Images/team-02.png" alt="Member">
+                        <img src="Images/team-05.png" alt="Member">
+                      </div>
+                    </td>
+                    <td>
+                      <span class="status progress">In Progress</span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Bouba App</td>
+                    <td>05 Sep 2021</td>
+                    <td>Bouba</td>
+                    <td>$800</td>
+                    <td>
+                      <div class="project-team">
+                        <img src="Images/team-02.png" alt="Member">
+                        <img src="Images/team-03.png" alt="Member">
+                      </div>
+                    </td>
+                    <td>
+                      <span class="status completed">Completed</span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Mahmoud Website</td>
+                    <td>22 May 2021</td>
+                    <td>Mahmoud</td>
+                    <td>$600</td>
+                    <td>
+                      <div class="project-team">
+                        <img src="Images/team-01.png" alt="Member">
+                        <img src="Images/team-02.png" alt="Member">
+                      </div>
+                    </td>
+                    <td>
+                      <span class="status completed">Completed</span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Sayed Website</td>
+                    <td>24 May 2021</td>
+                    <td>Sayed</td>
+                    <td>$300</td>
+                    <td>
+                      <div class="project-team">
+                        <img src="Images/team-01.png" alt="Member">
+                        <img src="Images/team-03.png" alt="Member">
+                      </div>
+                    </td>
+                    <td>
+                      <span class="status rejected">Rejected</span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Arena Application</td>
+                    <td>01 Mar 2021</td>
+                    <td>Arena Company</td>
+                    <td>$2600</td>
+                    <td>
+                      <div class="project-team">
+                        <img src="Images/team-01.png" alt="Member">
+                        <img src="Images/team-02.png" alt="Member">
+                        <img src="Images/team-03.png" alt="Member">
+                        <img src="Images/team-05.png" alt="Member">
+                      </div>
+                    </td>
+                    <td>
+                      <span class="status completed">Completed</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Settings Page -->
+      <div id="settings">
+        <h1>Settings</h1>
+
+        <div class="settings-wrapper">
+
+          <!-- Site Control -->
+          <div class="settings-card">
+            <h2>Site Control</h2>
+            <p>Control The Website If There Is Maintenance</p>
+
+            <div class="setting-line">
+              <div>
+                <h3>Website Control</h3>
+                <p>Open/Close Website And Type The Reason</p>
+              </div>
+
+              <label class="toggle">
+                <input type="checkbox" checked>
+                <span></span>
+              </label>
+            </div>
+
+            <textarea placeholder="Close Message Content"></textarea>
+          </div>
+
+          <!-- General Info -->
+          <div class="settings-card">
+            <h2>General Info</h2>
+            <p>General Information About Your Account</p>
+
+            <label for="first-name">First Name</label>
+            <input id="first-name" type="text" placeholder="First Name">
+
+            <label for="last-name">Last Name</label>
+            <input id="last-name" type="text" placeholder="Last Name">
+
+            <label for="email">Email</label>
+
+            <div class="email-row">
+              <input id="email" type="email" value="o@nn.sa" disabled>
+              <a href="#settings" class="change-link">Change</a>
+            </div>
+          </div>
+
+          <!-- Security Info -->
+          <div class="settings-card">
+            <h2>Security Info</h2>
+            <p>Security Information About Your Account</p>
+
+            <div class="setting-line">
+              <div>
+                <h3>Password</h3>
+                <p>Last Change On 25/10/2021</p>
+              </div>
+
+              <a href="#settings" class="settings-button">Change</a>
+            </div>
+
+            <div class="setting-line">
+              <div>
+                <h3>Two-Factor Authentication</h3>
+                <p>Enable/Disable The Feature</p>
+              </div>
+
+              <label class="toggle">
+                <input type="checkbox" checked>
+                <span></span>
+              </label>
+            </div>
+
+            <div class="setting-line">
+              <div>
+                <h3>Devices</h3>
+                <p>Check The Login Devices List</p>
+              </div>
+
+              <a href="#settings" class="settings-button gray">Devices</a>
+            </div>
+          </div>
+
+          <!-- Social Info -->
+          <div class="settings-card">
+            <h2>Social Info</h2>
+            <p>Social Media Information</p>
+
+            <div class="social-input">
+              <i class="fa-brands fa-twitter"></i>
+              <input type="text" placeholder="Twitter Username">
+            </div>
+
+            <div class="social-input">
+              <i class="fa-brands fa-facebook-f"></i>
+              <input type="text" placeholder="Facebook Username">
+            </div>
+
+            <div class="social-input">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <input type="text" placeholder="LinkedIn Username">
+            </div>
+
+            <div class="social-input">
+              <i class="fa-brands fa-youtube"></i>
+              <input type="text" placeholder="YouTube Username">
+            </div>
+          </div>
+
+          <!-- Widgets Control -->
+          <div class="settings-card">
+            <h2>Widgets Control</h2>
+            <p>Show/Hide Widgets</p>
+
+            <div class="widget-choice">
+              <label>
+                <input type="checkbox" checked>
+                Quick Draft
+              </label>
+
+              <label>
+                <input type="checkbox" checked>
+                Yearly Targets
+              </label>
+
+              <label>
+                <input type="checkbox" checked>
+                Tickets Statistics
+              </label>
+
+              <label>
+                <input type="checkbox" checked>
+                Latest News
+              </label>
+
+              <label>
+                <input type="checkbox">
+                Latest Tasks
+              </label>
+
+              <label>
+                <input type="checkbox" checked>
+                Top Search Items
+              </label>
+            </div>
+          </div>
+
+          <!-- Backup Manager -->
+          <div class="settings-card">
+            <h2>Backup Manager</h2>
+            <p>Control Backup Time And Location</p>
+
+            <div class="backup-options">
+              <label>
+                <input type="radio" name="backup-time" checked>
+                Daily
+              </label>
+
+              <label>
+                <input type="radio" name="backup-time">
+                Weekly
+              </label>
+
+              <label>
+                <input type="radio" name="backup-time">
+                Monthly
+              </label>
+            </div>
+
+            <div class="backup-servers">
+              <label>
+                <input type="radio" name="backup-server">
+                <span>
+                  <i class="fa-solid fa-server"></i>
+                  Megaman
+                </span>
+              </label>
+
+              <label>
+                <input type="radio" name="backup-server" checked>
+                <span>
+                  <i class="fa-solid fa-server"></i>
+                  Zero
+                </span>
+              </label>
+
+              <label>
+                <input type="radio" name="backup-server">
+                <span>
+                  <i class="fa-solid fa-server"></i>
+                  Sigma
+                </span>
+              </label>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Profile Page -->
+      <div id="profile">
+        <h1>Profile</h1>
+
+        <div class="profile-wrapper">
+
+          <!-- Profile Overview -->
+          <div class="profile-overview">
+
+            <div class="profile-avatar">
+              <img src="Images/avatar.png" alt="Profile">
+              <h2>Osama Elzero</h2>
+              <p>Level 20</p>
+
+              <div class="level-progress">
+                <span></span>
+              </div>
+
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+
+              <span class="rating-count">550 Rating</span>
+            </div>
+
+            <div class="profile-details">
+
+              <div class="profile-section">
+                <h3>General Information</h3>
+
+                <div class="profile-data">
+                  <p>
+                    <span>Full Name:</span>
+                    Osama Mohamed
+                  </p>
+
+                  <p>
+                    <span>Gender:</span>
+                    Male
+                  </p>
+
+                  <p>
+                    <span>Country:</span>
+                    Egypt
+                  </p>
+                </div>
+
+                <label class="toggle">
+                  <input type="checkbox" checked>
+                  <span></span>
+                </label>
+              </div>
+
+              <div class="profile-section">
+                <h3>Personal Information</h3>
+
+                <div class="profile-data">
+                  <p>
+                    <span>Email:</span>
+                    o@nn.sa
+                  </p>
+
+                  <p>
+                    <span>Phone:</span>
+                    019123456789
+                  </p>
+
+                  <p>
+                    <span>Date Of Birth:</span>
+                    25/10/1982
+                  </p>
+                </div>
+
+                <label class="toggle">
+                  <input type="checkbox" checked>
+                  <span></span>
+                </label>
+              </div>
+
+              <div class="profile-section">
+                <h3>Job Information</h3>
+
+                <div class="profile-data">
+                  <p>
+                    <span>Title:</span>
+                    Full Stack Developer
+                  </p>
+
+                  <p>
+                    <span>Programming Language:</span>
+                    Python
+                  </p>
+
+                  <p>
+                    <span>Years Of Experience:</span>
+                    15+
+                  </p>
+                </div>
+
+                <label class="toggle">
+                  <input type="checkbox" checked>
+                  <span></span>
+                </label>
+              </div>
+
+              <div class="profile-section">
+                <h3>Billing Information</h3>
+
+                <div class="profile-data">
+                  <p>
+                    <span>Payment Method:</span>
+                    Paypal
+                  </p>
+
+                  <p>
+                    <span>Email:</span>
+                    email@website.com
+                  </p>
+
+                  <p>
+                    <span>Subscription:</span>
+                    Monthly
+                  </p>
+                </div>
+
+                <label class="toggle">
+                  <input type="checkbox">
+                  <span></span>
+                </label>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Profile Bottom -->
+          <div class="profile-bottom">
+
+            <!-- My Skills -->
+            <div class="my-skills">
+              <h2>My Skills</h2>
+              <p>Complete Skills List</p>
+
+              <div class="skill-row">
+                <span>HTML</span>
+                <span>Pugjs</span>
+                <span>HAML</span>
+              </div>
+
+              <div class="skill-row">
+                <span>CSS</span>
+                <span>SASS</span>
+                <span>Stylus</span>
+              </div>
+
+              <div class="skill-row">
+                <span>JavaScript</span>
+                <span>TypeScript</span>
+              </div>
+
+              <div class="skill-row">
+                <span>Vuejs</span>
+                <span>Reactjs</span>
+              </div>
+
+              <div class="skill-row">
+                <span>Jest</span>
+                <span>Jasmine</span>
+              </div>
+
+              <div class="skill-row">
+                <span>PHP</span>
+                <span>Laravel</span>
+              </div>
+
+              <div class="skill-row">
+                <span>Python</span>
+                <span>Django</span>
+              </div>
+            </div>
+
+            <!-- Latest Activities -->
+            <div class="latest-activities">
+              <h2>Latest Activities</h2>
+              <p>Latest Activities Done By The User</p>
+
+              <div class="activity-row">
+                <div class="activity-icon store">
+                  <i class="fa-solid fa-store"></i>
+                </div>
+
+                <div class="activity-info">
+                  <h3>Store</h3>
+                  <p>Bought The Mastering Python Course</p>
+                </div>
+
+                <div class="activity-time">
+                  <span>18:10</span>
+                  <p>Yesterday</p>
+                </div>
+              </div>
+
+              <div class="activity-row">
+                <div class="activity-icon academy">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div class="activity-info">
+                  <h3>Academy</h3>
+                  <p>Got The PHP Certificate</p>
+                </div>
+
+                <div class="activity-time">
+                  <span>16:05</span>
+                  <p>Yesterday</p>
+                </div>
+              </div>
+
+              <div class="activity-row">
+                <div class="activity-icon badges">
+                  <i class="fa-solid fa-award"></i>
+                </div>
+
+                <div class="activity-info">
+                  <h3>Badges</h3>
+                  <p>Unlocked The 10 Skills Badge</p>
+                </div>
+
+                <div class="activity-time">
+                  <span>18:05</span>
+                  <p>Yesterday</p>
+                </div>
+              </div>
+
+              <div class="activity-row">
+                <div class="activity-icon store">
+                  <i class="fa-solid fa-store"></i>
+                </div>
+
+                <div class="activity-info">
+                  <h3>Store</h3>
+                  <p>Bought The Typescript Course</p>
+                </div>
+
+                <div class="activity-time">
+                  <span>12:05</span>
+                  <p>Yesterday</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects Page -->
+      <div id="projects">
+        <h1>Projects</h1>
+
+        <div class="projects-wrapper">
+
+          <!-- Project 1 -->
+          <div class="project-card">
+            <span class="project-date">15/10/2021</span>
+
+            <h4>Elzero Dashboard</h4>
+            <p>Elzero Dashboard Project Design And Programming And Hosting</p>
+
+            <div class="project-members">
+              <img src="Images/team-01.png" alt="Member">
+              <img src="Images/team-02.png" alt="Member">
+              <img src="Images/team-03.png" alt="Member">
+              <img src="Images/team-04.png" alt="Member">
+              <img src="Images/team-05.png" alt="Member">
+            </div>
+
+            <div class="project-tags">
+              <span>Programming</span>
+              <span>Design</span>
+              <span>Hosting</span>
+              <span>Marketing</span>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-bar">
+                <span class="red" style="width: 50%"></span>
+              </div>
+
+              <div class="project-price">
+                <i class="fa-solid fa-dollar-sign"></i>
+                2500
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <span class="project-date">15/6/2022</span>
+
+            <h4>Academy Portal</h4>
+            <p>Academy Portal Project Design And Programming</p>
+
+            <div class="project-members">
+              <img src="Images/team-01.png" alt="Member">
+              <img src="Images/team-02.png" alt="Member">
+              <img src="Images/team-03.png" alt="Member">
+            </div>
+
+            <div class="project-tags">
+              <span>Programming</span>
+              <span>Design</span>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-bar">
+                <span class="green" style="width: 80%"></span>
+              </div>
+
+              <div class="project-price">
+                <i class="fa-solid fa-dollar-sign"></i>
+                1800
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <span class="project-date">15/6/2022</span>
+
+            <h4>Chatting Application</h4>
+            <p>Chatting Application Project Design</p>
+
+            <div class="project-members">
+              <img src="Images/team-01.png" alt="Member">
+              <img src="Images/team-02.png" alt="Member">
+              <img src="Images/team-03.png" alt="Member">
+            </div>
+
+            <div class="project-tags">
+              <span>Design</span>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-bar">
+                <span class="blue" style="width: 100%"></span>
+              </div>
+
+              <div class="project-price">
+                <i class="fa-solid fa-dollar-sign"></i>
+                950
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card">
+            <span class="project-date">15/6/2022</span>
+
+            <h4>Ahmed Dashboard</h4>
+            <p>Ahmed Dashboard Project Design And Programming And Hosting</p>
+
+            <div class="project-members">
+              <img src="Images/team-01.png" alt="Member">
+              <img src="Images/team-02.png" alt="Member">
+              <img src="Images/team-03.png" alt="Member">
+              <img src="Images/team-04.png" alt="Member">
+            </div>
+
+            <div class="project-tags">
+              <span>Programming</span>
+              <span>Design</span>
+              <span>Hosting</span>
+              <span>Marketing</span>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-bar">
+                <span class="green" style="width: 60%"></span>
+              </div>
+
+              <div class="project-price">
+                <i class="fa-solid fa-dollar-sign"></i>
+                1700
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="project-card">
+            <span class="project-date">15/6/2022</span>
+
+            <h4>Ahmed Portal</h4>
+            <p>Ahmed Portal Project Design And Programming</p>
+
+            <div class="project-members">
+              <img src="Images/team-01.png" alt="Member">
+              <img src="Images/team-02.png" alt="Member">
+              <img src="Images/team-03.png" alt="Member">
+            </div>
+
+            <div class="project-tags">
+              <span>Programming</span>
+              <span>Design</span>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-bar">
+                <span class="green" style="width: 70%"></span>
+              </div>
+
+              <div class="project-price">
+                <i class="fa-solid fa-dollar-sign"></i>
+                850
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="project-card">
+            <span class="project-date">15/6/2022</span>
+
+            <h4>Mohamed Application</h4>
+            <p>Mohamed Application Project Design</p>
+
+            <div class="project-members">
+              <img src="Images/team-01.png" alt="Member">
+              <img src="Images/team-02.png" alt="Member">
+              <img src="Images/team-03.png" alt="Member">
+            </div>
+
+            <div class="project-tags">
+              <span>Design</span>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-bar">
+                <span class="red" style="width: 40%"></span>
+              </div>
+
+              <div class="project-price">
+                <i class="fa-solid fa-dollar-sign"></i>
+                950
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7 -->
+          <div class="project-card">
+            <span class="project-date">15/6/2022</span>
+
+            <h4>Mohamed Dashboard</h4>
+            <p>Mohamed Dashboard Project Design And Programming And Hosting</p>
+
+            <div class="project-members">
+              <img src="Images/team-01.png" alt="Member">
+              <img src="Images/team-02.png" alt="Member">
+              <img src="Images/team-03.png" alt="Member">
+              <img src="Images/team-04.png" alt="Member">
+            </div>
+
+            <div class="project-tags">
+              <span>Programming</span>
+              <span>Design</span>
+              <span>Hosting</span>
+              <span>Marketing</span>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-bar">
+                <span class="green" style="width: 65%"></span>
+              </div>
+
+              <div class="project-price">
+                <i class="fa-solid fa-dollar-sign"></i>
+                1950
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 8 -->
+          <div class="project-card">
+            <span class="project-date">15/6/2022</span>
+
+            <h4>Mohamed Portal</h4>
+            <p>Mohamed Portal Project Design And Programming</p>
+
+            <div class="project-members">
+              <img src="Images/team-01.png" alt="Member">
+              <img src="Images/team-02.png" alt="Member">
+              <img src="Images/team-03.png" alt="Member">
+            </div>
+
+            <div class="project-tags">
+              <span>Programming</span>
+              <span>Design</span>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-bar">
+                <span class="green" style="width: 60%"></span>
+              </div>
+
+              <div class="project-price">
+                <i class="fa-solid fa-dollar-sign"></i>
+                1650
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 9 -->
+          <div class="project-card">
+            <span class="project-date">15/6/2022</span>
+
+            <h4>Ahmed Application</h4>
+            <p>Ahmed Application Project Design</p>
+
+            <div class="project-members">
+              <img src="Images/team-01.png" alt="Member">
+              <img src="Images/team-02.png" alt="Member">
+              <img src="Images/team-03.png" alt="Member">
+            </div>
+
+            <div class="project-tags">
+              <span>Design</span>
+            </div>
+
+            <div class="project-footer">
+              <div class="project-bar">
+                <span class="green" style="width: 90%"></span>
+              </div>
+
+              <div class="project-price">
+                <i class="fa-solid fa-dollar-sign"></i>
+                950
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Courses Page -->
+      <div id="courses">
+        <h1>Courses</h1>
+
+        <div class="courses-wrapper">
+
+          <!-- Course 1 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-01.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-01.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>Mastering Web Design</h3>
+              <p>Master The Art Of Web Designing And Mocking, Prototyping And Creating Web Design Architecture</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                950
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                165
+              </span>
+            </div>
+          </div>
+
+          <!-- Course 2 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-02.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-02.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>Data Structure And Algorithms</h3>
+              <p>Master The Art Of Data Structure And Famous Algorithms Like Sorting, Dividing And Conquering</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                1150
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                210
+              </span>
+            </div>
+          </div>
+
+          <!-- Course 3 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-03.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-01.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>Responsive Web Design</h3>
+              <p>Mastering Responsive Web Design And Media Queries And Know Everything About Breakpoints</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                650
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                90
+              </span>
+            </div>
+          </div>
+
+          <!-- Course 4 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-04.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-03.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>Mastering Python</h3>
+              <p>Mastering Python To Prepare For Data Science And AI And Automating Things In Your Life</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                950
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                250
+              </span>
+            </div>
+          </div>
+
+          <!-- Course 5 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-05.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-03.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>PHP Examples</h3>
+              <p>PHP Tutorials And Examples And Practice On Web Application And Connecting With Databases</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                850
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                150
+              </span>
+            </div>
+          </div>
+
+          <!-- Course 6 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-02.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-02.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>Data Structure And Algorithms</h3>
+              <p>Master The Art Of Data Structure And Famous Algorithms Like Sorting, Dividing And Conquering</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                1150
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                210
+              </span>
+            </div>
+          </div>
+
+          <!-- Course 7 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-03.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-01.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>Responsive Web Design</h3>
+              <p>Mastering Responsive Web Design And Media Queries And Know Everything About Breakpoints</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                650
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                90
+              </span>
+            </div>
+          </div>
+
+          <!-- Course 8 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-01.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-01.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>Mastering Web Design</h3>
+              <p>Master The Art Of Web Designing And Mocking, Prototyping And Creating Web Design Architecture</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                850
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                145
+              </span>
+            </div>
+          </div>
+
+          <!-- Course 9 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-05.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-03.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>PHP Examples</h3>
+              <p>PHP Tutorials And Examples And Practice On Web Application And Connecting With Databases</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                850
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                150
+              </span>
+            </div>
+          </div>
+
+          <!-- Course 10 -->
+          <div class="course-card">
+            <div class="course-cover">
+              <img class="course-image" src="Images/course-04.jpg" alt="Course">
+              <img class="course-teacher" src="Images/team-03.png" alt="Instructor">
+            </div>
+
+            <div class="course-details">
+              <h3>Mastering Python</h3>
+              <p>Mastering Python To Prepare For Data Science And AI And Automating Things In Your Life</p>
+            </div>
+
+            <div class="course-stats">
+              <span class="course-info-label">Course Info</span>
+
+              <span>
+                <i class="fa-regular fa-user"></i>
+                950
+              </span>
+
+              <span>
+                <i class="fa-regular fa-comments"></i>
+                250
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Friends Page -->
+      <div id="friends">
+        <h1>Friends</h1>
+
+        <div class="friends-wrapper">
+
+          <!-- Friend 1 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-01.jpg" alt="Ahmed Nasser">
+              <h3>Ahmed Nasser</h3>
+              <p>JavaScript Developer</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                99 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                15 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                25 Articles
+              </div>
+
+              <span class="vip-mark">VIP</span>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 02/10/2021</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Friend 2 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-02.jpg" alt="Omar Fathy">
+              <h3>Omar Fathy</h3>
+              <p>Cloud Developer</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                30 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                11 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                12 Articles
+              </div>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 02/08/2020</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Friend 3 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-03.jpg" alt="Omar Ahmed">
+              <h3>Omar Ahmed</h3>
+              <p>Mobile Developer</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                80 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                20 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                18 Articles
+              </div>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 02/06/2020</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Friend 4 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-04.jpg" alt="Shady Nabil">
+              <h3>Shady Nabil</h3>
+              <p>Back-End Developer</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                70 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                30 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                18 Articles
+              </div>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 28/06/2020</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Friend 5 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-05.jpg" alt="Mohamed Ibrahim">
+              <h3>Mohamed Ibrahim</h3>
+              <p>Algorithm Developer</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                80 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                30 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                18 Articles
+              </div>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 28/08/2020</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Friend 6 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-04.jpg" alt="Amr Hendawy">
+              <h3>Amr Hendawy</h3>
+              <p>Back-End Developer</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                70 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                30 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                18 Articles
+              </div>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 28/06/2020</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Friend 7 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-02.jpg" alt="Mahmoud Adel">
+              <h3>Mahmoud Adel</h3>
+              <p>Cloud Developer</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                30 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                11 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                12 Articles
+              </div>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 02/08/2020</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Friend 8 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-05.jpg" alt="Ahmed Abuzaid">
+              <h3>Ahmed Abuzaid</h3>
+              <p>Content Creator</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                80 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                30 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                18 Articles
+              </div>
+
+              <span class="vip-mark">VIP</span>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 28/08/2020</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Friend 9 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-01.jpg" alt="Gareeb Elshiekh">
+              <h3>Gareeb Elshiekh</h3>
+              <p>JavaScript Developer</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                90 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                15 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                25 Articles
+              </div>
+
+              <span class="vip-mark">VIP</span>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 02/10/2020</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Friend 10 -->
+          <div class="friend-card">
+            <div class="friend-contact">
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+
+              <span>
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+            </div>
+
+            <div class="friend-main">
+              <img src="Images/friend-03.jpg" alt="Hamza">
+              <h3>Hamza</h3>
+              <p>Front-End Developer</p>
+            </div>
+
+            <div class="friend-details">
+              <div>
+                <i class="fa-regular fa-face-smile"></i>
+                80 Friends
+              </div>
+
+              <div>
+                <i class="fa-solid fa-code-commit"></i>
+                20 Projects
+              </div>
+
+              <div>
+                <i class="fa-regular fa-newspaper"></i>
+                18 Articles
+              </div>
+            </div>
+
+            <div class="friend-footer">
+              <span>Joined 02/06/2020</span>
+
+              <div class="friend-actions">
+                <a href="#profile" class="friend-profile">Profile</a>
+                <span class="friend-remove">Remove</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Files Page -->
+      <div id="files">
+        <h1>Files</h1>
+
+        <div class="files-layout">
+
+          <!-- Files Statistics -->
+          <div class="files-stats">
+            <h2>Files Statistics</h2>
+
+            <div class="file-stat-row">
+              <div class="file-stat-icon blue">
+                <i class="fa-regular fa-file-pdf"></i>
+              </div>
+
+              <div class="file-stat-info">
+                <span>PDF Files</span>
+                <p>130 Files</p>
+              </div>
+
+              <span class="file-stat-size">6.5GB</span>
+            </div>
+
+            <div class="file-stat-row">
+              <div class="file-stat-icon green">
+                <i class="fa-regular fa-images"></i>
+              </div>
+
+              <div class="file-stat-info">
+                <span>Images</span>
+                <p>115 Files</p>
+              </div>
+
+              <span class="file-stat-size">3.5GB</span>
+            </div>
+
+            <div class="file-stat-row">
+              <div class="file-stat-icon red">
+                <i class="fa-regular fa-file-word"></i>
+              </div>
+
+              <div class="file-stat-info">
+                <span>Word Files</span>
+                <p>110 Files</p>
+              </div>
+
+              <span class="file-stat-size">3.2GB</span>
+            </div>
+
+            <div class="file-stat-row">
+              <div class="file-stat-icon orange">
+                <i class="fa-solid fa-file-csv"></i>
+              </div>
+
+              <div class="file-stat-info">
+                <span>CSV Files</span>
+                <p>99 Files</p>
+              </div>
+
+              <span class="file-stat-size">2.9GB</span>
+            </div>
+
+            <a href="#files" class="upload-button">
+              <i class="fa-solid fa-angles-up"></i>
+              Upload
+            </a>
+          </div>
+
+          <!-- Files Wrapper -->
+          <div class="files-wrapper">
+
+            <!-- File 1 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/pdf.svg" alt="PDF File">
+              </div>
+
+              <h3>my-file.pdf</h3>
+              <p>Elzero</p>
+
+              <div class="file-card-footer">
+                <span>20/06/2020</span>
+                <span>5.5MB</span>
+              </div>
+            </div>
+
+            <!-- File 2 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/avi.svg" alt="AVI File">
+              </div>
+
+              <h3>my-file.avi</h3>
+              <p>Admin</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+
+            <!-- File 3 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/eps.svg" alt="EPS File">
+              </div>
+
+              <h3>my-file.eps</h3>
+              <p>Uploader</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+
+            <!-- File 4 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/psd.svg" alt="PSD File">
+              </div>
+
+              <h3>my-file.psd</h3>
+              <p>Osama</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+
+            <!-- File 5 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/dll.svg" alt="DLL File">
+              </div>
+
+              <h3>my-file.dll</h3>
+              <p>Coder</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>2.2MB</span>
+              </div>
+            </div>
+
+            <!-- File 6 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/png.svg" alt="PNG File">
+              </div>
+
+              <h3>my-file.png</h3>
+              <p>Designer</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>1.1MB</span>
+              </div>
+            </div>
+
+            <!-- File 7 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/dll.svg" alt="DLL File">
+              </div>
+
+              <h3>my-file.dll</h3>
+              <p>Coder</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>2.2MB</span>
+              </div>
+            </div>
+
+            <!-- File 8 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/png.svg" alt="PNG File">
+              </div>
+
+              <h3>my-file.png</h3>
+              <p>Designer</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>1.1MB</span>
+              </div>
+            </div>
+
+            <!-- File 9 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/psd.svg" alt="PSD File">
+              </div>
+
+              <h3>my-file.psd</h3>
+              <p>Osama</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+
+            <!-- File 10 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/pdf.svg" alt="PDF File">
+              </div>
+
+              <h3>my-file.pdf</h3>
+              <p>Elzero</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>5.5MB</span>
+              </div>
+            </div>
+
+            <!-- File 11 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/avi.svg" alt="AVI File">
+              </div>
+
+              <h3>my-file.avi</h3>
+              <p>Admin</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+
+            <!-- File 12 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/eps.svg" alt="EPS File">
+              </div>
+
+              <h3>my-file.eps</h3>
+              <p>Uploader</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+
+            <!-- File 13 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/pdf.svg" alt="PDF File">
+              </div>
+
+              <h3>my-file.pdf</h3>
+              <p>Elzero</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>5.5MB</span>
+              </div>
+            </div>
+
+            <!-- File 14 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/avi.svg" alt="AVI File">
+              </div>
+
+              <h3>my-file.avi</h3>
+              <p>Admin</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+
+            <!-- File 15 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/eps.svg" alt="EPS File">
+              </div>
+
+              <h3>my-file.eps</h3>
+              <p>Uploader</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+
+            <!-- File 16 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/psd.svg" alt="PSD File">
+              </div>
+
+              <h3>my-file.psd</h3>
+              <p>Osama</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+
+            <!-- File 17 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/dll.svg" alt="DLL File">
+              </div>
+
+              <h3>my-file.dll</h3>
+              <p>Coder</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>2.2MB</span>
+              </div>
+            </div>
+
+            <!-- File 18 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/png.svg" alt="PNG File">
+              </div>
+
+              <h3>my-file.png</h3>
+              <p>Designer</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>1.1MB</span>
+              </div>
+            </div>
+
+            <!-- File 19 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/dll.svg" alt="DLL File">
+              </div>
+
+              <h3>my-file.dll</h3>
+              <p>Coder</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>2.2MB</span>
+              </div>
+            </div>
+
+            <!-- File 20 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/png.svg" alt="PNG File">
+              </div>
+
+              <h3>my-file.png</h3>
+              <p>Designer</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>1.1MB</span>
+              </div>
+            </div>
+
+            <!-- File 21 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/psd.svg" alt="PSD File">
+              </div>
+
+              <h3>my-file.psd</h3>
+              <p>Osama</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+
+            <!-- File 22 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/pdf.svg" alt="PDF File">
+              </div>
+
+              <h3>my-file.pdf</h3>
+              <p>Elzero</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>5.5MB</span>
+              </div>
+            </div>
+
+            <!-- File 23 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/avi.svg" alt="AVI File">
+              </div>
+
+              <h3>my-file.avi</h3>
+              <p>Admin</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+
+            <!-- File 24 -->
+            <div class="file-card">
+              <i class="fa-solid fa-download download-icon"></i>
+
+              <div class="file-image">
+                <img src="Images/eps.svg" alt="EPS File">
+              </div>
+
+              <h3>my-file.eps</h3>
+              <p>Uploader</p>
+
+              <div class="file-card-footer">
+                <span>16/5/2021</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Plans Page -->
+      <div id="plans">
+        <h1>Plans</h1>
+
+        <div class="plans-wrapper">
+
+          <!-- Free Plan -->
+          <div class="plan-card free-plan">
+            <div class="plan-head">
+              <h2>Free</h2>
+
+              <div class="plan-price">
+                <span>$</span>
+                0.00
+              </div>
+            </div>
+
+            <ul class="plan-features">
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Access All Text Lessons</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Access All Videos Lessons</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Appear On Leaderboard</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-xmark x-icon"></i>
+                <span>Browse Content Without Ads</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-xmark x-icon"></i>
+                <span>Access All Assignments</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-xmark x-icon"></i>
+                <span>Get Daily Prizes</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-xmark x-icon"></i>
+                <span>Earn Certificate</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-xmark x-icon"></i>
+                <span>1 GB Space For Hosting Files</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-xmark x-icon"></i>
+                <span>Access Badge System</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+            </ul>
+
+            <a href="#plans" class="join-button">Join</a>
+          </div>
+
+          <!-- Basic Plan -->
+          <div class="plan-card basic-plan">
+            <div class="plan-head">
+              <h2>Basic</h2>
+
+              <div class="plan-price">
+                <span>$</span>
+                7.99
+              </div>
+            </div>
+
+            <ul class="plan-features">
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Access All Text Lessons</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Access All Videos Lessons</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Appear On Leaderboard</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Browse Content Without Ads</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Access All Assignments</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Get Daily Prizes</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-xmark x-icon"></i>
+                <span>Earn Certificate</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-xmark x-icon"></i>
+                <span>1 GB Space For Hosting Files</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-xmark x-icon"></i>
+                <span>Access Badge System</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+            </ul>
+
+            <a href="#plans" class="join-button">Join</a>
+          </div>
+
+          <!-- Premium Plan -->
+          <div class="plan-card premium-plan">
+            <div class="plan-head">
+              <h2>Premium</h2>
+
+              <div class="plan-price">
+                <span>$</span>
+                19.99
+              </div>
+            </div>
+
+            <ul class="plan-features">
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Access All Text Lessons</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Access All Videos Lessons</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Appear On Leaderboard</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Browse Content Without Ads</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Access All Assignments</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Get Daily Prizes</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Earn Certificate</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>1 GB Space For Hosting Files</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+
+              <li>
+                <i class="fa-solid fa-check check-icon"></i>
+                <span>Access Badge System</span>
+                <i class="fa-regular fa-circle-question help-icon"></i>
+              </li>
+            </ul>
+
+            <p class="current-plan">This Is Your Current Plan</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
